@@ -1,0 +1,21 @@
+
+.home{
+    background-color: #2c3136;
+    color: #fff;
+    padding: 0 0 100px 0;
+
+}
+.home .container .row .title {
+
+    padding: 50px 10px;
+    text-transform: capitalize;
+
+}
+.home .container .row .title h2{
+    font-size: 35px;
+    margin-top: 20PX;
+}
+.home .container .row .title span {
+    font-size: 20px;
+    color: #dfd404;
+}

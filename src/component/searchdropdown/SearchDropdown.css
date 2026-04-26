@@ -1,0 +1,213 @@
+/* Overlay */
+.pro-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  backdrop-filter: blur(3px);
+  z-index: 1500;
+  transition: opacity 0.3s ease;
+  -webkit-transition: opacity 0.3s ease;
+  -moz-transition: opacity 0.3s ease;
+  -ms-transition: opacity 0.3s ease;
+  -o-transition: opacity 0.3s ease;
+}
+
+/* Wrapper */
+.pro-wrapper {
+  position: relative;
+  width: 100%;
+  z-index: 2000;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Input */
+.pro-input-container {
+  display: flex;
+  align-items: center;
+  background-color: #000;
+  border-radius: 30px;
+  overflow: hidden;
+  height: 45px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  -ms-border-radius: 30px;
+  -o-border-radius: 30px;
+}
+
+.pro-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+.pro-input::placeholder {
+  color: #aaa;
+}
+
+.pro-btn-search {
+  width: 50px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+  -webkit-transition: transform 0.2s ease, color 0.2s ease;
+  -moz-transition: transform 0.2s ease, color 0.2s ease;
+  -ms-transition: transform 0.2s ease, color 0.2s ease;
+  -o-transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.pro-btn-search:hover {
+  transform: scale(1.1);
+  color: #dfd404;
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  -o-transform: scale(1.1);
+}
+
+/* Dropdown */
+.pro-dropdown {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  right: 0;
+  background-color: #000;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.7);
+  overflow-y: auto;
+  max-height: 300px;
+  max-height: 300px;
+  z-index: 2001;
+  opacity: 0;
+  transform: translateY(-15px);
+  animation-duration: 0.3s;
+  animation-fill-mode: forwards;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  -webkit-transform: translateY(-15px);
+  -moz-transform: translateY(-15px);
+  -ms-transform: translateY(-15px);
+  -o-transform: translateY(-15px);
+}
+
+.pro-dropdown.show {
+  animation-name: pro-fadeInSlide;
+}
+
+.pro-dropdown.hide {
+  animation-name: pro-fadeOutSlide;
+}
+.pro-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pro-dropdown::-webkit-scrollbar-track {
+  background: #111;
+  border-radius: 10px;
+}
+
+.pro-dropdown::-webkit-scrollbar-thumb {
+  background: #dfd404;
+  border-radius: 10px;
+}
+
+.pro-dropdown::-webkit-scrollbar-thumb:hover {
+  background: #bfb003;
+}
+@keyframes pro-fadeInSlide {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pro-fadeOutSlide {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-15px); }
+}
+
+/* Movie item */
+.pro-dropdown-item {
+  padding: 8px 12px;
+  transition: all 0.2s ease;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  width: 100%;
+  text-align: left;
+  -webkit-transition: all 0.2s ease;
+  -moz-transition: all 0.2s ease;
+  -ms-transition: all 0.2s ease;
+  -o-transition: all 0.2s ease;
+}
+
+.pro-dropdown-item:hover,
+.pro-dropdown-item.active {
+  background-color: #dfd404;
+  color: #000;
+}
+
+.pro-movie-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pro-movie-item img {
+  width: 50px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 5px;
+  transition: transform 0.2s ease;
+  -webkit-transition: transform 0.2s ease;
+  -moz-transition: transform 0.2s ease;
+  -ms-transition: transform 0.2s ease;
+  -o-transition: transform 0.2s ease;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+.pro-movie-item img:hover {
+  transform: scale(1.05);
+  -webkit-transform: scale(1.05);
+  -moz-transform: scale(1.05);
+  -ms-transform: scale(1.05);
+  -o-transform: scale(1.05);
+}
+
+.pro-movie-info h6 {
+  margin: 0;
+  font-size: 14px;
+  color: inherit;
+  white-space: normal;
+  overflow: visible;   
+  text-overflow: unset; 
+  word-break: break-word; 
+
+}
+
+.pro-movie-info span {
+  font-size: 12px;
+  color: inherit;
+}
+
+.pro-highlight {
+  color: #dfd404;
+  font-weight: bold;
+}

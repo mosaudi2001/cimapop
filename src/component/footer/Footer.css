@@ -1,0 +1,9 @@
+.owner{
+    background-color: #000;
+    padding: 20px 0;
+    color: #ffffff9c;
+    text-transform: capitalize;
+}
+.owner span{
+    color: #dfd404;
+}

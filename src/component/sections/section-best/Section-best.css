@@ -1,0 +1,14 @@
+.best{
+    background-color: #2c3136;
+    color: #fff;
+    text-align: center;
+    text-transform: capitalize;
+}
+.best .title{
+    padding: 100px 0;
+}
+.best .title h6{
+    text-transform: uppercase;
+    color: #dfd404;
+    word-spacing: 2px;
+}
